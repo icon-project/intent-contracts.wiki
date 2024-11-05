@@ -2,7 +2,8 @@
 
 ## Mainnet(Staging)
 ### EVM
-- `Intents` : 0x53E0095C57673fC16fA3FA2414bAD3200844Ec17
+- `intents` : 0x53E0095C57673fC16fA3FA2414bAD3200844Ec17
+- `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
 ### SUI
 - `intent` : 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600
 - `intent_admin_cap` : 0x6fc04e55edd1d11e3883d68b1f24f64ad6b24f242acdd8e346acff4e31ae3512
