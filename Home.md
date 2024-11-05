@@ -1,0 +1,18 @@
+# Contract Addresses
+
+## Mainnet
+
+### SUI
+intent : 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600)
+intent_admin_cap : 0x6fc04e55edd1d11e3883d68b1f24f64ad6b24f242acdd8e346acff4e31ae3512)
+intent_storage : 0x78e96d7acd208baba0c37c1fd5d193088fa8f5ea45d18fa4c32eb3721307529d)
+intent_upgrade_capability : 0xf109e6fbef7b24dcaf3bad31d9d30ce4696f9fbdc1e1fd3af8b688c9f71213c1)
+
+
+## Testnet
+
+### SUI
+intent : 0xcc8fb2868f09006b4c8b0699a2648fc7ecc820a8b1195f1086f7d6a78a526d17
+intent_admin_cap : 0xff4ec51453243e13bd573aeae3e1e96177fa504419226547c5fe03fcb6734c3f
+intent_storage : 0x6847bf17cc8f433af68fb28b3b2b33b0d4eaa95e7a61fb0fdd66a6c9f3161164
+intent_upgrade_capability : 0xe17cf9bf58e36d5aa43cfe02a27ab1892ed06186b10f4396098c6a50cc3da46e
