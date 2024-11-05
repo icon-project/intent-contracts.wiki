@@ -1,6 +1,6 @@
 # Contract Addresses
 
-## Mainnet
+## Mainnet(Staging)
 
 ### SUI
 intent : 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600)
