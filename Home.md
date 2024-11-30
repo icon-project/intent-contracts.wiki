@@ -5,7 +5,7 @@
 - `intents` : 0x53E0095C57673fC16fA3FA2414bAD3200844Ec17
 - `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
 ### SUI
-- `intent` : 0x60e1374475a5ed016e264c1c3a59ee9c1a42726f93b100ee22cad053f293b6f5
+- `intent` : 0x60e1374475a5ed016e264c1c3a59ee9c1a42726f93b100ee22cad053f293b6f5 (latest)
 -  intent events emitted on: 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600(original package)
 - `intent_admin_cap` : 0x6fc04e55edd1d11e3883d68b1f24f64ad6b24f242acdd8e346acff4e31ae3512
 - `intent_storage` : 0x78e96d7acd208baba0c37c1fd5d193088fa8f5ea45d18fa4c32eb3721307529d
@@ -16,7 +16,7 @@
 ## Testnet
 
 ### SUI
-- intent : 0x00a548c42bcde3cdca0f60462082212621b403acdc177426573340a9d0953bf7 
+- intent : 0x00a548c42bcde3cdca0f60462082212621b403acdc177426573340a9d0953bf7 (latest)
 - intents events emitted on: 0xcc8fb2868f09006b4c8b0699a2648fc7ecc820a8b1195f1086f7d6a78a526d17(original package)
 - intent_admin_cap : 0xff4ec51453243e13bd573aeae3e1e96177fa504419226547c5fe03fcb6734c3f
 - intent_storage : 0x6847bf17cc8f433af68fb28b3b2b33b0d4eaa95e7a61fb0fdd66a6c9f3161164
