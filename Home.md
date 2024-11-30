@@ -5,7 +5,8 @@
 - `intents` : 0x53E0095C57673fC16fA3FA2414bAD3200844Ec17
 - `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
 ### SUI
-- `intent` : 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600
+- `intent` : 0x60e1374475a5ed016e264c1c3a59ee9c1a42726f93b100ee22cad053f293b6f5
+   intent events emitted on: 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600
 - `intent_admin_cap` : 0x6fc04e55edd1d11e3883d68b1f24f64ad6b24f242acdd8e346acff4e31ae3512
 - `intent_storage` : 0x78e96d7acd208baba0c37c1fd5d193088fa8f5ea45d18fa4c32eb3721307529d
 - `intent_upgrade_capability` : 0xf109e6fbef7b24dcaf3bad31d9d30ce4696f9fbdc1e1fd3af8b688c9f71213c1
