@@ -7,6 +7,9 @@
 ### Base
 - `intents` : 0x95F2d0F611Aa9222a2B5F03e9ab0A1aeA66381b9
 - `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
+### Polygon
+- `intents` : 0xa3e6E49B5eDceb922f3729D2Ef8efd1c42aFFF0e
+- `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
 ### ICON
 - `intents` : cx55f6ac86d82a14022c338c8c0033eeceeeab382d
 - `relayer_address` : hxb3eca4ce3a2489361579a85d84d0c0475143d3b5
