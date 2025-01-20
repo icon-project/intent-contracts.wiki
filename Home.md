@@ -1,9 +1,15 @@
 # Contract Addresses
 
 ## Mainnet(Staging)
-### EVM
+### Arbitrum
 - `intents` : 0x53E0095C57673fC16fA3FA2414bAD3200844Ec17
 - `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
+### Base
+- `intents` : 0x95F2d0F611Aa9222a2B5F03e9ab0A1aeA66381b9
+- `relayer_address` : 0x35D1B13C0DE523207c2106DE2e704E16EB1516b3
+### ICON
+- `intents` : cx55f6ac86d82a14022c338c8c0033eeceeeab382d
+- `relayer_address` : hxb3eca4ce3a2489361579a85d84d0c0475143d3b5
 ### SUI
 - `intent` : 0x60e1374475a5ed016e264c1c3a59ee9c1a42726f93b100ee22cad053f293b6f5 (latest)
 -  intent events emitted on: 0xbf8044a8f498b43e48ad9ad8a7d23027a45255903e8b4765dda38da2d1b89600(original package)
