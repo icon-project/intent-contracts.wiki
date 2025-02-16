@@ -20,6 +20,11 @@
 - `intent_storage` : 0x78e96d7acd208baba0c37c1fd5d193088fa8f5ea45d18fa4c32eb3721307529d
 - `intent_upgrade_capability` : 0xf109e6fbef7b24dcaf3bad31d9d30ce4696f9fbdc1e1fd3af8b688c9f71213c1
 - `relayer_address` : 0xaec7bc1a53bc4acfd224ca8ce9d43a3e7e6bcbf94b331994884e7798410bec12
+## STELLAR
+- `intents`: CDZPLSD426ZCR5XB2D7HDYEDEAS5KYZFX6JEPLFY7QOQ3QHE6DHMECW7
+
+## SOLANA
+- `intents` : 
 
 
 ## Testnet
