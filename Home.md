@@ -24,7 +24,7 @@
 - `intents`: CDZPLSD426ZCR5XB2D7HDYEDEAS5KYZFX6JEPLFY7QOQ3QHE6DHMECW7
 
 ## SOLANA
-- `intents` : 
+- `intents` : FgPgECEpBRdV9gV18jR7icvpPabEvgVJof3A6aPn1UjY
 
 
 ## Testnet
@@ -35,3 +35,6 @@
 - intent_admin_cap : 0xff4ec51453243e13bd573aeae3e1e96177fa504419226547c5fe03fcb6734c3f
 - intent_storage : 0x6847bf17cc8f433af68fb28b3b2b33b0d4eaa95e7a61fb0fdd66a6c9f3161164
 - intent_upgrade_capability : 0xe17cf9bf58e36d5aa43cfe02a27ab1892ed06186b10f4396098c6a50cc3da46e
+
+### SOLANA
+- intents: 7ba2Jhdi6AfVC1BqWctzZGLS3wfzecwTzMcd5jeyzNjq
