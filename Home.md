@@ -37,4 +37,4 @@
 - intent_upgrade_capability : 0xe17cf9bf58e36d5aa43cfe02a27ab1892ed06186b10f4396098c6a50cc3da46e
 
 ### SOLANA
-- intents: 7ba2Jhdi6AfVC1BqWctzZGLS3wfzecwTzMcd5jeyzNjq
+- `intents`: 7ba2Jhdi6AfVC1BqWctzZGLS3wfzecwTzMcd5jeyzNjq
